@@ -14,6 +14,7 @@ export const pickupLocations = [
   'Auli',
   'Joshimath',
   'Haridwar',
+  'Rishikesh',
   'Dehradun',
 ];
 
