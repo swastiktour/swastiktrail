@@ -5,7 +5,7 @@ import { createRouteStructuredData } from '../data/routeStructuredData.js';
 import { servicePages } from '../data/servicePages.js';
 import { travelGuides } from '../data/travelGuides.js';
 
-const SITE_URL = `https://chauhanshailesh906.github.io${import.meta.env.BASE_URL.replace(/\/$/, '')}`;
+const SITE_URL = `https://swastiktour.github.io${import.meta.env.BASE_URL.replace(/\/$/, '')}`;
 const publicAsset = (filename) => `${import.meta.env.BASE_URL}${filename}`;
 const canonicalPath = (path) => `${path.replace(/\/$/, '')}/`;
 const formatFare = (fare) =>

@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-const SITE_URL = `https://chauhanshailesh906.github.io${import.meta.env.BASE_URL.replace(/\/$/, '')}`;
+const SITE_URL = `https://swastiktour.github.io${import.meta.env.BASE_URL.replace(/\/$/, '')}`;
 
 function setMeta(attribute, key, content) {
   let element = document.head.querySelector(`meta[${attribute}="${key}"]`);

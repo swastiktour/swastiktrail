@@ -3,7 +3,7 @@ import SEO from '../SEO';
 import { servicePages } from '../data/servicePages.js';
 import { googleReviews, googleReviewsProfileUrl } from '../data/googleReviews.js';
 
-const SITE_URL = `https://chauhanshailesh906.github.io${import.meta.env.BASE_URL.replace(/\/$/, '')}`;
+const SITE_URL = `https://swastiktour.github.io${import.meta.env.BASE_URL.replace(/\/$/, '')}`;
 const publicAsset = (filename) => `${import.meta.env.BASE_URL}${filename}`;
 
 const businessStructuredData = {

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://chauhanshailesh906.github.io/swastiktrail/sitemap.xml
+Sitemap: https://swastiktour.github.io/swastiktrail/sitemap.xml

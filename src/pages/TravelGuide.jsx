@@ -3,7 +3,7 @@ import SEO from '../SEO';
 import { servicePages } from '../data/servicePages.js';
 import { createTravelGuideStructuredData } from '../data/travelGuideStructuredData.js';
 
-const SITE_URL = `https://chauhanshailesh906.github.io${import.meta.env.BASE_URL.replace(/\/$/, '')}`;
+const SITE_URL = `https://swastiktour.github.io${import.meta.env.BASE_URL.replace(/\/$/, '')}`;
 const publicAsset = (filename) => `${import.meta.env.BASE_URL}${filename}`;
 
 function TravelGuide({ guide }) {

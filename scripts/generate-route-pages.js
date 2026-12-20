@@ -6,7 +6,7 @@ import { StaticRouter } from 'react-router-dom';
 import { createServer } from 'vite';
 
 const distDirectory = resolve('dist');
-const siteUrl = 'https://chauhanshailesh906.github.io/swastiktrail';
+const siteUrl = 'https://swastiktour.github.io/swastiktrail';
 const basename =
   process.env.GITHUB_ACTIONS === 'true' ? '/swastiktrail' : '/';
 
