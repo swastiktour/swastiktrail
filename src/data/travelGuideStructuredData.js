@@ -31,11 +31,11 @@ export function createTravelGuideStructuredData(guide, siteUrl) {
         mainEntityOfPage: pageUrl,
         author: {
           '@type': 'Organization',
-          name: 'Swastik Taxi Services',
+          name: 'Swastik Trail',
         },
         publisher: {
           '@type': 'Organization',
-          name: 'Swastik Taxi Services',
+          name: 'Swastik Trail',
           url: `${siteUrl}/`,
         },
       },

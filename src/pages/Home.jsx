@@ -10,7 +10,7 @@ const businessStructuredData = {
   '@context': 'https://schema.org',
   '@type': 'TaxiService',
   '@id': `${SITE_URL}/#business`,
-  name: 'Swastik Taxi Services',
+  name: 'Swastik Trail',
   url: `${SITE_URL}/`,
   image: `${SITE_URL}/logo.webp`,
   telephone: '+91-94561-03026',
@@ -19,8 +19,8 @@ const businessStructuredData = {
   openingHours: 'Mo-Su 00:00-23:59',
   priceRange: '₹₹',
   sameAs: [
-    'https://www.instagram.com/swastiktaxiservices',
-    'https://www.facebook.com/swastiktaxiservices/',
+    'https://www.instagram.com/swastiktrail',
+    'https://www.facebook.com/swastiktrail/',
   ],
   areaServed: [
     'Joshimath',
@@ -44,10 +44,10 @@ function SocialLinks() {
     <>
       <a
         className="cta-btn social-button instagram-button"
-        href="https://www.instagram.com/swastiktaxiservices"
+        href="https://www.instagram.com/swastiktrail"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Swastik Taxi Services on Instagram"
+        aria-label="Swastik Trail on Instagram"
       >
         <svg className="social-icon" viewBox="0 0 24 24" aria-hidden="true">
           <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" strokeWidth="2" />
@@ -58,10 +58,10 @@ function SocialLinks() {
       </a>
       <a
         className="cta-btn social-button facebook-button"
-        href="https://www.facebook.com/swastiktaxiservices/"
+        href="https://www.facebook.com/swastiktrail/"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Swastik Taxi Services on Facebook"
+        aria-label="Swastik Trail on Facebook"
       >
         <svg className="social-icon" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="12" r="10" fill="currentColor" />
@@ -161,13 +161,13 @@ function Home() {
     <div className="home-page">
       <SEO
         title="Taxi Service in Joshimath, Auli & Badrinath | Swastik"
-        description="Book a Joshimath taxi with Swastik Taxi Services for Auli, Badrinath, Govindghat, Haridwar and Dehradun. One-way and round trips. Call +91 94561 03026."
+        description="Book a Joshimath taxi with Swastik Trail for Auli, Badrinath, Govindghat, Haridwar and Dehradun. One-way and round trips. Call +91 94561 03026."
         canonicalPath="/"
         structuredData={structuredData}
       />
       <header className="topbar container">
         <div className="brand-header">
-          <img src={publicAsset('logo.webp')} alt="Swastik Taxi Services" className="brand-logo" />
+          <img src={publicAsset('logo.webp')} alt="Swastik Trail" className="brand-logo" />
         </div>
 
         <nav className="main-nav">
@@ -185,10 +185,10 @@ function Home() {
         <section className="hero container" id="home">
           <div className="hero-copy">
             <h1>
-              <span>Swastik Taxi Services in Joshimath, Auli &amp; Badrinath.</span>
+              <span>Swastik Trail in Joshimath, Auli &amp; Badrinath.</span>
             </h1>
             <p>
-              Swastik Taxi Services is your travel partner in Uttarakhand. Book trusted rides for Haridwar, Badrinath, Govindghat, Auli, Joshimath and local or outstation trips.
+              Swastik Trail is your travel partner in Uttarakhand. Book trusted rides for Haridwar, Badrinath, Govindghat, Auli, Joshimath and local or outstation trips.
             </p>
 
             <div className="hero-actions">
@@ -240,10 +240,10 @@ function Home() {
           <div className="local-service-card">
             <div className="section-heading">
               <span>Local taxi service</span>
-              <h2>Book Swastik Taxi Services from Joshimath to Auli, Badrinath &amp; Govindghat</h2>
+              <h2>Book Swastik Trail from Joshimath to Auli, Badrinath &amp; Govindghat</h2>
             </div>
             <p>
-              Need a reliable cab from Joshimath? Swastik Taxi Services offers one-way and round-trip rides to Auli, Badrinath, Govindghat and Rishikesh. Check your route and estimated fare online, then call us to confirm availability and your final fare.
+              Need a reliable cab from Joshimath? Swastik Trail offers one-way and round-trip rides to Auli, Badrinath, Govindghat and Rishikesh. Check your route and estimated fare online, then call us to confirm availability and your final fare.
             </p>
             <div className="hero-actions">
               <Link to="/booking" className="cta-btn primary"><ActionIcon type="taxi" />Book Your Taxi</Link>
@@ -377,7 +377,7 @@ function Home() {
           <div className="contact-box">
             <div>
               <span>Need a cab now?</span>
-              <h2>Book your ride with Swastik Taxi Services</h2>
+              <h2>Book your ride with Swastik Trail</h2>
             </div>
 
             <div className="contact-actions">

@@ -19,8 +19,8 @@ function TravelGuides() {
       />
 
       <header className="topbar container service-topbar">
-        <Link to="/" className="brand-header" aria-label="Swastik Taxi Services home">
-          <img src={publicAsset('logo.webp')} alt="Swastik Taxi Services" className="brand-logo" />
+        <Link to="/" className="brand-header" aria-label="Swastik Trail home">
+          <img src={publicAsset('logo.webp')} alt="Swastik Trail" className="brand-logo" />
         </Link>
         <nav className="main-nav" aria-label="Main navigation">
           <Link to="/">Home</Link>

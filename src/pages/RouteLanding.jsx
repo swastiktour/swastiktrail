@@ -44,8 +44,8 @@ function RouteLanding({ page }) {
       />
 
       <header className="topbar container service-topbar">
-        <Link to="/" className="brand-header" aria-label="Swastik Taxi Services home">
-          <img src={publicAsset('logo.webp')} alt="Swastik Taxi Services" className="brand-logo" />
+        <Link to="/" className="brand-header" aria-label="Swastik Trail home">
+          <img src={publicAsset('logo.webp')} alt="Swastik Trail" className="brand-logo" />
         </Link>
         <nav className="main-nav" aria-label="Main navigation">
           <Link to="/">Home</Link>
@@ -64,7 +64,7 @@ function RouteLanding({ page }) {
       <main>
         <section className="hero container service-hero">
           <div className="hero-copy">
-            <span className="eyebrow">Swastik Taxi Services</span>
+            <span className="eyebrow">Swastik Trail</span>
             <h1><span>{page.title}</span></h1>
             <p>{page.intro}</p>
             <div className="hero-actions">
@@ -207,7 +207,7 @@ function RouteLanding({ page }) {
           <div className="contact-box">
             <div>
               <span>Ready to travel?</span>
-              <h2>Book with Swastik Taxi Services</h2>
+              <h2>Book with Swastik Trail</h2>
             </div>
             <div className="contact-actions">
               <Link to={bookingUrl} className="cta-btn secondary">Book Now</Link>

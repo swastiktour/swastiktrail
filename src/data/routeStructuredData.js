@@ -8,7 +8,7 @@ export function createRouteStructuredData(page, siteUrl) {
       {
         '@type': 'TaxiService',
         '@id': businessId,
-        name: 'Swastik Taxi Services',
+        name: 'Swastik Trail',
         url: `${siteUrl}/`,
         image: `${siteUrl}/logo.webp`,
         telephone: '+91-94561-03026',

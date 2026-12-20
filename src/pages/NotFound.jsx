@@ -5,8 +5,8 @@ function NotFound() {
   return (
     <div className="home-page">
       <SEO
-        title="Page not found | Swastik Taxi Services"
-        description="This Swastik Taxi Services page could not be found."
+        title="Page not found | Swastik Trail"
+        description="This Swastik Trail page could not be found."
         noindex
       />
       <main className="not-found container">

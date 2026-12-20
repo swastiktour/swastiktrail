@@ -31,7 +31,7 @@
 }
 
 .topbar {
-  min-height: 84px;
+  min-height: 96px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -55,7 +55,7 @@
 }
 
 .brand-logo {
-  height: 58px;
+  height: 76px;
   width: auto;
   max-width: 260px;
   object-fit: contain;
@@ -926,7 +926,7 @@
   }
 
   .brand-logo {
-    height: 48px;
+    height: 64px;
   }
 
   .main-nav {

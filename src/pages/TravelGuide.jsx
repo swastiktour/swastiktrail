@@ -22,8 +22,8 @@ function TravelGuide({ guide }) {
       />
 
       <header className="topbar container service-topbar">
-        <Link to="/" className="brand-header" aria-label="Swastik Taxi Services home">
-          <img src={publicAsset('logo.webp')} alt="Swastik Taxi Services" className="brand-logo" />
+        <Link to="/" className="brand-header" aria-label="Swastik Trail home">
+          <img src={publicAsset('logo.webp')} alt="Swastik Trail" className="brand-logo" />
         </Link>
         <nav className="main-nav" aria-label="Main navigation">
           <Link to="/">Home</Link>
@@ -44,7 +44,7 @@ function TravelGuide({ guide }) {
       <main>
         <section className="hero container guide-hero">
           <div className="hero-copy">
-            <span className="eyebrow">Swastik Taxi Services · Travel guide</span>
+            <span className="eyebrow">Swastik Trail · Travel guide</span>
             <h1>{guide.title}</h1>
             <p>{guide.intro}</p>
           </div>

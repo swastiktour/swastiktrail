@@ -41,7 +41,7 @@ const Booking = () => {
   const paymentAmount = fareEstimate;
   const upiQuery = new URLSearchParams({
     pa: UPI_ID,
-    pn: 'Swastik Taxi Services',
+    pn: 'Swastik Trail',
     am: String(paymentAmount ?? ''),
     cu: 'INR',
     tn: 'Taxi booking',
@@ -166,8 +166,8 @@ const Booking = () => {
   return (
     <div className="booking-container">
       <SEO
-        title="Book a Taxi | Swastik Taxi Services"
-        description="Request a one-way or round-trip taxi with Swastik Taxi Services for Uttarakhand travel."
+        title="Book a Taxi | Swastik Trail"
+        description="Request a one-way or round-trip taxi with Swastik Trail for Uttarakhand travel."
         noindex
       />
       <div className="booking-card">

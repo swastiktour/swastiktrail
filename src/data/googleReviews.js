@@ -4,7 +4,7 @@ export const googleReviews = [
   {
     name: 'Hotel Shyam Palace',
     rating: 5,
-    text: 'Nice experience with swastik taxi services .. Keep it up. Good driver in mountain. Best taxi services providing in Joshimath',
+    text: 'Nice experience with Swastik Trail .. Keep it up. Good driver in mountain. Best taxi services providing in Joshimath',
   },
   {
     name: 'Vishal Chauhan',
