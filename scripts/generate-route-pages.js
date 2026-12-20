@@ -6,9 +6,9 @@ import { StaticRouter } from 'react-router-dom';
 import { createServer } from 'vite';
 
 const distDirectory = resolve('dist');
-const siteUrl = 'https://chauhanshailesh906.github.io/swastiktaxiservices';
+const siteUrl = 'https://chauhanshailesh906.github.io/swastiktrail';
 const basename =
-  process.env.GITHUB_ACTIONS === 'true' ? '/swastiktaxiservices' : '/';
+  process.env.GITHUB_ACTIONS === 'true' ? '/swastiktrail' : '/';
 
 function replaceRequired(html, pattern, replacement, description) {
   const found =
