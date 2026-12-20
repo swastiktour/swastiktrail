@@ -11,11 +11,11 @@
     <meta name="robots" content="index, follow" />
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%swastik.svg" />
     <link rel="canonical" href="https://chauhanshailesh906.github.io/swastiktrail/" />
-    <title>Taxi Service in Joshimath, Auli &amp; Badrinath | Swastik</title>
+    <title>Joshimath Taxi Service for Auli &amp; Badrinath | Swastik Trail</title>
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_IN" />
     <meta property="og:site_name" content="Swastik Trail" />
-    <meta property="og:title" content="Taxi Service in Joshimath, Auli &amp; Badrinath | Swastik" />
+    <meta property="og:title" content="Joshimath Taxi Service for Auli &amp; Badrinath | Swastik Trail" />
     <meta
       property="og:description"
       content="Book a Joshimath taxi with Swastik Trail for Auli, Badrinath, Govindghat, Haridwar and Dehradun. One-way and round trips. Call +91 94561 03026."
@@ -24,7 +24,7 @@
     <meta property="og:image" content="https://chauhanshailesh906.github.io/swastiktrail/logo.webp" />
     <meta property="og:image:alt" content="Swastik Trail logo" />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Taxi Service in Joshimath, Auli &amp; Badrinath | Swastik" />
+    <meta name="twitter:title" content="Joshimath Taxi Service for Auli &amp; Badrinath | Swastik Trail" />
     <meta
       name="twitter:description"
       content="Book a Joshimath taxi with Swastik Trail for Auli, Badrinath, Govindghat, Haridwar and Dehradun. One-way and round trips. Call +91 94561 03026."
@@ -34,26 +34,48 @@
     <script id="business-structured-data" type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "TaxiService",
-        "@id": "https://chauhanshailesh906.github.io/swastiktrail/#business",
-        "name": "Swastik Trail",
-        "url": "https://chauhanshailesh906.github.io/swastiktrail/",
-        "image": "https://chauhanshailesh906.github.io/swastiktrail/logo.webp",
-        "telephone": "+91-94561-03026",
-        "description": "Joshimath taxi service for local rides and trips to Auli, Badrinath, Govindghat, Haridwar and Dehradun.",
-        "priceRange": "₹₹",
-        "openingHours": "Mo-Su 00:00-23:59",
-        "areaServed": ["Joshimath", "Auli", "Badrinath", "Rishikesh", "Haridwar", "Govindghat", "Uttarakhand"],
-        "sameAs": [
-          "https://www.instagram.com/swastiktrail",
-          "https://www.facebook.com/swastiktrail/"
-        ],
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+91-94561-03026",
-          "contactType": "reservations",
-          "availableLanguage": ["English", "Hindi"]
-        }
+        "@graph": [
+          {
+            "@type": "TaxiService",
+            "@id": "https://chauhanshailesh906.github.io/swastiktrail/#business",
+            "name": "Swastik Trail",
+            "url": "https://chauhanshailesh906.github.io/swastiktrail/",
+            "image": "https://chauhanshailesh906.github.io/swastiktrail/logo.webp",
+            "logo": "https://chauhanshailesh906.github.io/swastiktrail/logo.webp",
+            "telephone": "+91-94561-03026",
+            "description": "Reliable taxi and cab service for one-way, round-trip and hill travel in Joshimath, Auli, Badrinath, Rishikesh and across Uttarakhand.",
+            "openingHours": "Mo-Su 00:00-23:59",
+            "priceRange": "₹₹",
+            "sameAs": [
+              "https://www.instagram.com/swastiktrail",
+              "https://www.facebook.com/swastiktrail/"
+            ],
+            "areaServed": [
+              { "@type": "Place", "name": "Joshimath" },
+              { "@type": "Place", "name": "Auli" },
+              { "@type": "Place", "name": "Badrinath" },
+              { "@type": "Place", "name": "Rishikesh" },
+              { "@type": "Place", "name": "Haridwar" },
+              { "@type": "Place", "name": "Govindghat" },
+              { "@type": "Place", "name": "Uttarakhand" }
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+91-94561-03026",
+              "contactType": "reservations",
+              "availableLanguage": ["English", "Hindi"]
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://chauhanshailesh906.github.io/swastiktrail/#website",
+            "name": "Swastik Trail",
+            "url": "https://chauhanshailesh906.github.io/swastiktrail/",
+            "publisher": {
+              "@id": "https://chauhanshailesh906.github.io/swastiktrail/#business"
+            }
+          }
+        ]
       }
     </script>
   </head>

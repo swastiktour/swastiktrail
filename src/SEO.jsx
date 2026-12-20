@@ -12,11 +12,19 @@ function setMeta(attribute, key, content) {
   element.setAttribute('content', content);
 }
 
-function SEO({ title, description, canonicalPath, noindex = false, structuredData }) {
+function SEO({
+  title,
+  description,
+  canonicalPath,
+  noindex = false,
+  structuredData,
+  openGraphType = 'website',
+}) {
   useEffect(() => {
     document.title = title;
     setMeta('name', 'description', description);
     setMeta('name', 'robots', noindex ? 'noindex, follow' : 'index, follow');
+    setMeta('property', 'og:type', openGraphType);
     setMeta('property', 'og:title', title);
     setMeta('property', 'og:description', description);
     setMeta('name', 'twitter:title', title);
@@ -54,7 +62,7 @@ function SEO({ title, description, canonicalPath, noindex = false, structuredDat
     } else {
       schema?.remove();
     }
-  }, [title, description, canonicalPath, noindex, structuredData]);
+  }, [title, description, canonicalPath, noindex, structuredData, openGraphType]);
 
   return null;
 }

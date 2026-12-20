@@ -19,6 +19,7 @@ function TravelGuide({ guide }) {
         description={guide.description}
         canonicalPath={`${guide.path}/`}
         structuredData={structuredData}
+        openGraphType="article"
       />
 
       <header className="topbar container service-topbar">

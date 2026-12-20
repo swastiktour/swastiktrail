@@ -7,12 +7,12 @@ const SITE_URL = `https://chauhanshailesh906.github.io${import.meta.env.BASE_URL
 const publicAsset = (filename) => `${import.meta.env.BASE_URL}${filename}`;
 
 const businessStructuredData = {
-  '@context': 'https://schema.org',
   '@type': 'TaxiService',
   '@id': `${SITE_URL}/#business`,
   name: 'Swastik Trail',
   url: `${SITE_URL}/`,
   image: `${SITE_URL}/logo.webp`,
+  logo: `${SITE_URL}/logo.webp`,
   telephone: '+91-94561-03026',
   description:
     'Reliable taxi and cab service for one-way, round-trip and hill travel in Joshimath, Auli, Badrinath, Rishikesh and across Uttarakhand.',
@@ -37,6 +37,14 @@ const businessStructuredData = {
     contactType: 'reservations',
     availableLanguage: ['English', 'Hindi'],
   },
+};
+
+const websiteStructuredData = {
+  '@type': 'WebSite',
+  '@id': `${SITE_URL}/#website`,
+  name: 'Swastik Trail',
+  url: `${SITE_URL}/`,
+  publisher: { '@id': `${SITE_URL}/#business` },
 };
 
 function SocialLinks() {
@@ -143,6 +151,7 @@ function Home() {
     '@context': 'https://schema.org',
     '@graph': [
       businessStructuredData,
+      websiteStructuredData,
       {
         '@type': 'FAQPage',
         mainEntity: faqs.map((faq) => ({
@@ -160,7 +169,7 @@ function Home() {
   return (
     <div className="home-page">
       <SEO
-        title="Taxi Service in Joshimath, Auli & Badrinath | Swastik"
+        title="Joshimath Taxi Service for Auli & Badrinath | Swastik Trail"
         description="Book a Joshimath taxi with Swastik Trail for Auli, Badrinath, Govindghat, Haridwar and Dehradun. One-way and round trips. Call +91 94561 03026."
         canonicalPath="/"
         structuredData={structuredData}

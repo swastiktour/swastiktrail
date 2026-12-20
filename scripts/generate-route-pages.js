@@ -27,10 +27,26 @@ function escapeAttribute(value) {
     .replace(/>/g, '&gt;');
 }
 
-function setMetadata(html, { title, description, canonicalUrl, noindex = false }) {
+function setMetadata(
+  html,
+  {
+    title,
+    description,
+    canonicalUrl,
+    noindex = false,
+    openGraphType = 'website',
+  },
+) {
   const escapedTitle = escapeAttribute(title);
   const escapedDescription = escapeAttribute(description);
   const metadataTags = [
+    [
+      /<meta\s+property="og:type"[^>]*\/>/,
+      canonicalUrl === null
+        ? ''
+        : `<meta property="og:type" content="${escapeAttribute(openGraphType)}" />`,
+      'Open Graph type',
+    ],
     [
       /<meta\s+property="og:title"[^>]*\/>/,
       canonicalUrl === null
@@ -226,6 +242,7 @@ try {
       title: guide.metaTitle,
       description: guide.description,
       canonicalUrl,
+      openGraphType: 'article',
     });
     guideHtml = replaceStructuredData(
       guideHtml,

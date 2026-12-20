@@ -1,6 +1,6 @@
 export const travelGuidesIndex = {
   title: 'Uttarakhand Taxi Travel Guides',
-  metaTitle: 'Joshimath & Uttarakhand Taxi Travel Guides | Swastik',
+  metaTitle: 'Joshimath & Uttarakhand Taxi Travel Guides | Swastik Trail',
   description:
     'Practical taxi planning guides for journeys between Joshimath, Auli, Badrinath, Haridwar and Dehradun.',
 };
@@ -9,7 +9,7 @@ export const travelGuides = [
   {
     path: '/travel-guides/joshimath-to-badrinath-taxi-planning',
     title: 'Joshimath to Badrinath Taxi: Trip Planning Guide',
-    metaTitle: 'Joshimath to Badrinath Taxi Trip Guide | Swastik',
+    metaTitle: 'Joshimath to Badrinath Taxi Trip Guide | Swastik Trail',
     description:
       'Use this practical checklist to plan pickup, vehicle, fare confirmation and current travel information for a Joshimath to Badrinath taxi.',
     intro:
@@ -48,7 +48,7 @@ export const travelGuides = [
   {
     path: '/travel-guides/joshimath-to-auli-taxi-planning',
     title: 'Joshimath to Auli Taxi: What to Plan Before You Go',
-    metaTitle: 'Joshimath to Auli Taxi Planning Guide | Swastik',
+    metaTitle: 'Joshimath to Auli Taxi Planning Guide | Swastik Trail',
     description:
       'Plan a Joshimath to Auli taxi by confirming pickup, local access, return arrangements, vehicle and current conditions.',
     intro:
@@ -86,7 +86,7 @@ export const travelGuides = [
   {
     path: '/travel-guides/haridwar-to-badrinath-taxi-guide',
     title: 'Haridwar to Badrinath by Taxi: A Practical Planning Guide',
-    metaTitle: 'Haridwar to Badrinath Taxi Guide | Swastik',
+    metaTitle: 'Haridwar to Badrinath Taxi Guide | Swastik Trail',
     description:
       'A practical checklist for arranging a Haridwar to Badrinath taxi, including pickup details, breaks, vehicle and travel updates.',
     intro:
@@ -124,7 +124,7 @@ export const travelGuides = [
   {
     path: '/travel-guides/dehradun-to-joshimath-taxi-guide',
     title: 'Dehradun to Joshimath Taxi: Booking Checklist',
-    metaTitle: 'Dehradun to Joshimath Taxi Booking Guide | Swastik',
+    metaTitle: 'Dehradun to Joshimath Taxi Booking Guide | Swastik Trail',
     description:
       'Prepare for a Dehradun to Joshimath taxi booking with clear pickup details, a suitable vehicle and a flexible hill-travel plan.',
     intro:
