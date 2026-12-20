@@ -249,7 +249,7 @@ function Home() {
           <div className="local-service-card">
             <div className="section-heading">
               <span>Local taxi service</span>
-              <h2>Book Swastik Trail from Joshimath to Auli, Badrinath &amp; Govindghat</h2>
+              <h2>Book your ride with Swastik Trail</h2>
             </div>
             <p>
               Need a reliable cab from Joshimath? Swastik Trail offers one-way and round-trip rides to Auli, Badrinath, Govindghat and Rishikesh. Check your route and estimated fare online, then call us to confirm availability and your final fare.
