@@ -7,6 +7,7 @@ const SITE_URL = `https://swastiktour.github.io${import.meta.env.BASE_URL.replac
 const publicAsset = (filename) => `${import.meta.env.BASE_URL}${filename}`;
 
 const businessStructuredData = {
+  '@context': 'https://schema.org',
   '@type': 'TaxiService',
   '@id': `${SITE_URL}/#business`,
   name: 'Swastik Trail',
@@ -15,7 +16,7 @@ const businessStructuredData = {
   logo: `${SITE_URL}/logo.webp`,
   telephone: '+91-94561-03026',
   description:
-    'Premium taxi, homestay, hotel and tour package enquiries for Joshimath, Auli, Badrinath and Uttarakhand.',
+    'Taxi service based in Joshimath, Uttarakhand, with local and outstation rides to Auli, Badrinath and nearby destinations.',
   openingHours: 'Mo-Su 00:00-23:59',
   priceRange: '₹₹',
   address: {
@@ -224,8 +225,8 @@ function Home() {
   return (
     <div className="home-page">
       <SEO
-        title="Swastik Trail | Taxi, Homestay & Hotel Booking in Uttarakhand"
-        description="Discover Uttarakhand with Swastik Trail. Book taxis, homestays, hotels and tour packages through WhatsApp. Based in Joshimath, Uttarakhand."
+        title="Swastik Trail Taxi Service | Joshimath, Auli & Badrinath"
+        description="Book a Joshimath taxi with Swastik Trail for Auli, Badrinath and nearby routes. Compare Dzire and Ertiga fare estimates, then call us to confirm."
         canonicalPath="/"
         structuredData={structuredData}
       />
@@ -247,12 +248,11 @@ function Home() {
       <main>
         <section className="hero container" id="home">
           <div className="hero-copy">
-            <span className="eyebrow">Premium Uttarakhand travel partner</span>
             <h1>
-              <span>Discover the Beauty of Uttarakhand</span>
+              <span>Swastik Trail Taxi Service in Joshimath</span>
             </h1>
             <p>
-              Premium stays, reliable taxis and unforgettable mountain experiences with Swastik Trail.
+              Book a Joshimath taxi with Swastik Trail for Auli, Badrinath and nearby Uttarakhand routes. Choose a Dzire or Ertiga, check your estimated fare and call us to confirm.
             </p>
 
             <div className="hero-actions">

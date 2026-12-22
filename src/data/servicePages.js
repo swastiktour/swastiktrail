@@ -83,9 +83,9 @@ export const servicePages = [
   {
     path: '/joshimath-to-badrinath-taxi',
     title: 'Joshimath to Badrinath Taxi',
-    metaTitle: 'Joshimath to Badrinath Taxi | Swastik Trail',
+    metaTitle: 'Badrinath Taxi from Joshimath | Swastik Trail',
     description:
-      'Book a one-way or round-trip taxi from Joshimath to Badrinath. Compare Dzire and Ertiga fare estimates with Swastik Trail.',
+      'Book a Badrinath taxi from Joshimath for a one-way or round trip. Compare Dzire and Ertiga fare estimates, then call Swastik Trail to confirm.',
     pickup: 'Joshimath',
     drop: 'Badrinath',
     fromLabel: 'Joshimath',
@@ -118,9 +118,9 @@ export const servicePages = [
   {
     path: '/joshimath-to-auli-taxi',
     title: 'Joshimath to Auli Taxi',
-    metaTitle: 'Joshimath to Auli Taxi | Swastik Trail',
+    metaTitle: 'Auli Taxi from Joshimath | Swastik Trail',
     description:
-      'Book a taxi from Joshimath to Auli with one-way and round-trip options. Check Dzire and Ertiga estimates and confirm your ride.',
+      'Book an Auli taxi from Joshimath for a one-way or round trip. Compare Dzire and Ertiga fare estimates, then call Swastik Trail to confirm.',
     pickup: 'Joshimath',
     drop: 'Auli',
     fromLabel: 'Joshimath',
