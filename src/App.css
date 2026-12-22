@@ -379,6 +379,15 @@
   letter-spacing: -0.035em;
 }
 
+.single-line-heading {
+  max-width: 100%;
+}
+
+.single-line-heading h2 {
+  white-space: nowrap;
+  font-size: clamp(0.875rem, calc(3.2vw + 0.25rem), 3.2rem);
+}
+
 #joshimath-taxi {
   padding-top: 40px;
   padding-bottom: 40px;
@@ -414,101 +423,6 @@
 
 .local-service-card .hero-actions {
   margin-bottom: 0;
-}
-
-.premium-services {
-  padding-top: 64px;
-  padding-bottom: 24px;
-}
-
-.service-category-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.service-category-card {
-  min-height: 330px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  padding: 22px;
-  border: 1px solid var(--line);
-  border-radius: 22px;
-  background:
-    radial-gradient(circle at 100% 0%, rgba(40, 123, 120, 0.10), transparent 10rem),
-    rgba(255, 255, 255, 0.94);
-  box-shadow: 0 14px 32px rgba(21, 52, 45, 0.07);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-}
-
-.service-category-card:hover {
-  transform: translateY(-5px);
-  border-color: #b7cbbf;
-  box-shadow: 0 20px 38px rgba(21, 52, 45, 0.12);
-}
-
-.service-category-icon {
-  width: 48px;
-  height: 48px;
-  display: grid;
-  place-items: center;
-  margin-bottom: 18px;
-  border-radius: 14px;
-  background: var(--forest);
-  color: #fff;
-  font-weight: 900;
-  letter-spacing: 0.04em;
-  box-shadow: 0 10px 22px rgba(23, 75, 85, 0.18);
-}
-
-.service-category-icon.stay,
-.service-category-icon.hotel {
-  background: var(--emerald);
-}
-
-.service-category-icon.tour {
-  background: var(--amber);
-}
-
-.service-category-card h3 {
-  margin: 0 0 6px;
-  color: var(--forest-dark);
-  font-size: 1.25rem;
-}
-
-.service-category-card strong {
-  color: var(--emerald);
-  font-size: 0.84rem;
-}
-
-.service-category-card p {
-  margin: 10px 0 20px;
-  color: var(--muted);
-  line-height: 1.65;
-}
-
-.service-category-action {
-  margin-top: auto;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 42px;
-  padding: 9px 12px;
-  border: 1px solid #c9d8cf;
-  border-radius: 10px;
-  color: var(--forest);
-  background: #fff;
-  text-decoration: none;
-  font-size: 0.82rem;
-  font-weight: 850;
-  text-align: center;
-}
-
-.service-category-action:hover,
-.service-category-action:focus-visible {
-  border-color: var(--emerald);
-  color: var(--emerald);
 }
 
 .service-breadcrumb {
@@ -720,13 +634,14 @@
 }
 
 .car-icon {
-  width: min(360px, 100%);
-  height: 180px;
-  object-fit: contain;
+  display: block;
+  width: min(420px, 100%);
+  height: auto;
+  margin: 0 auto;
 }
 
 .fleet-card h3 {
-  margin: 12px 0 4px;
+  margin: 8px 0 4px;
   color: var(--forest-dark);
   font-size: 1.5rem;
 }
@@ -842,6 +757,12 @@
   color: var(--forest);
 }
 
+.reviews > .cta-btn {
+  display: flex;
+  width: fit-content;
+  margin-top: 24px;
+}
+
 .faq-list {
   display: grid;
   gap: 12px;
@@ -866,8 +787,8 @@
 
 .contact-box {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
+  align-items: flex-start;
+  flex-direction: column;
   gap: 24px;
   padding: clamp(28px, 5vw, 46px);
   border-radius: 28px;
@@ -888,16 +809,18 @@
 }
 
 .contact-box h2 {
-  max-width: 650px;
+  max-width: none;
   margin: 8px 0 0;
   font-size: clamp(1.8rem, 3.8vw, 3rem);
   line-height: 1.08;
+  white-space: nowrap;
 }
 
 .contact-actions {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  width: 100%;
   gap: 10px;
 }
 
@@ -920,6 +843,7 @@
   color: #c9dad2;
   overflow-wrap: anywhere;
   line-height: 1.7;
+  font-weight: 700;
 }
 
 .footer-inner ul {
@@ -934,16 +858,19 @@
 .footer-inner h4,
 .footer-brand {
   color: #fff;
+  font-weight: 700;
 }
 
 .footer-inner h3,
 .footer-inner h4 {
   margin: 0 0 10px;
+  font-weight: 700;
 }
 
 .footer-inner a {
   color: #dfece6;
   transition: color 0.2s ease;
+  font-weight: 700;
 }
 
 .footer-inner a:hover,
@@ -984,10 +911,6 @@
     grid-template-columns: 1fr;
   }
 
-  .service-category-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .hero-panel {
     max-width: 620px;
   }
@@ -1008,16 +931,16 @@
 }
 
 @media (max-width: 760px) {
+  .contact-box h2 {
+    white-space: normal;
+  }
+
+  .contact-actions .cta-btn {
+    flex: 1 1 0;
+  }
+
   .container {
     width: calc(100% - 24px);
-  }
-
-  .premium-services {
-    padding-top: 44px;
-  }
-
-  .service-category-grid {
-    grid-template-columns: 1fr;
   }
 
   .topbar {

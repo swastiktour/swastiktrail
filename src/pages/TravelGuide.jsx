@@ -94,7 +94,7 @@ function TravelGuide({ guide }) {
         <div className="footer-inner">
           <div>
             <div className="logo-title footer-brand">Swastik Trail</div>
-            <p>Your Journey, Our Responsibility.</p>
+            <p>Your journey, our responsibility.</p>
           </div>
           <div>
             <h3>Contact</h3>
