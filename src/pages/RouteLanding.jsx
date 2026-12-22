@@ -221,8 +221,8 @@ function RouteLanding({ page }) {
       <footer className="site-footer container">
         <div className="footer-inner">
           <div>
-            <div className="logo-title footer-brand">SWASTIK</div>
-            <p>Safe and comfortable taxi journeys across Uttarakhand.</p>
+            <div className="logo-title footer-brand">Swastik Trail</div>
+            <p>Your Journey, Our Responsibility.</p>
           </div>
           <div>
             <h3>Taxi pages</h3>

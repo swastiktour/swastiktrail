@@ -15,9 +15,15 @@ const businessStructuredData = {
   logo: `${SITE_URL}/logo.webp`,
   telephone: '+91-94561-03026',
   description:
-    'Reliable taxi and cab service for one-way, round-trip and hill travel in Joshimath, Auli, Badrinath, Rishikesh and across Uttarakhand.',
+    'Premium taxi, homestay, hotel and tour package enquiries for Joshimath, Auli, Badrinath and Uttarakhand.',
   openingHours: 'Mo-Su 00:00-23:59',
   priceRange: '₹₹',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Joshimath',
+    addressRegion: 'Uttarakhand',
+    addressCountry: 'IN',
+  },
   sameAs: [
     'https://www.instagram.com/swastiktrail',
     'https://www.facebook.com/swastiktrail/',
@@ -135,6 +141,48 @@ function Home() {
     { title: 'Joshimath', subtitle: 'A scenic mountain town with spiritual charm', image: 'joshimath.webp' }
   ];
 
+  const whatsappUrl = (message) =>
+    `https://wa.me/919456103026?text=${encodeURIComponent(message)}`;
+
+  const services = [
+    {
+      title: 'Taxi Services',
+      subtitle: 'Safe and reliable journeys',
+      description: 'One-way and round-trip taxi bookings for Uttarakhand destinations.',
+      icon: 'taxi',
+      message: 'Hello Swastik Trail, I want to enquire about taxi services.',
+      action: 'Explore Taxi',
+      link: '/booking',
+    },
+    {
+      title: 'Homestays',
+      subtitle: 'Comfortable mountain stays',
+      description: 'Find a welcoming homestay for an authentic Uttarakhand experience.',
+      icon: 'stay',
+      message: 'Hello Swastik Trail, I want to enquire about a homestay.',
+      action: 'Enquire on WhatsApp',
+      external: true,
+    },
+    {
+      title: 'Hotels',
+      subtitle: 'Find your perfect stay',
+      description: 'Get help choosing the right hotel for your trip and budget.',
+      icon: 'hotel',
+      message: 'Hello Swastik Trail, I want to enquire about hotel booking.',
+      action: 'Enquire on WhatsApp',
+      external: true,
+    },
+    {
+      title: 'Tour Packages',
+      subtitle: 'Explore Uttarakhand',
+      description: 'Plan memorable tours, pilgrimages and Himalayan journeys.',
+      icon: 'tour',
+      message: 'Hello Swastik Trail, I want to enquire about Uttarakhand tour packages.',
+      action: 'Enquire on WhatsApp',
+      external: true,
+    },
+  ];
+
   const faqs = [
     {
       question: 'Can I book a taxi from Joshimath to Auli or Badrinath?',
@@ -163,14 +211,21 @@ function Home() {
           },
         })),
       },
+      {
+        '@type': 'PostalAddress',
+        '@id': `${SITE_URL}/#address`,
+        addressLocality: 'Joshimath',
+        addressRegion: 'Uttarakhand',
+        addressCountry: 'IN',
+      },
     ],
   };
 
   return (
     <div className="home-page">
       <SEO
-        title="Joshimath Taxi Service for Auli & Badrinath | Swastik Trail"
-        description="Book a Joshimath taxi with Swastik Trail for Auli, Badrinath, Govindghat, Haridwar and Dehradun. One-way and round trips. Call +91 94561 03026."
+        title="Swastik Trail | Taxi, Homestay & Hotel Booking in Uttarakhand"
+        description="Discover Uttarakhand with Swastik Trail. Book taxis, homestays, hotels and tour packages through WhatsApp. Based in Joshimath, Uttarakhand."
         canonicalPath="/"
         structuredData={structuredData}
       />
@@ -181,11 +236,10 @@ function Home() {
 
         <nav className="main-nav">
           <a href="#home">Home</a>
+          <a href="#services">Services</a>
           <a href="#routes">Routes</a>
           <a href="#fleet">Fleet</a>
-          <a href="#about">Why Us</a>
           <a href="#reviews">Reviews</a>
-          <a href="#faq">FAQ</a>
           <a href="#contact">Contact</a>
         </nav>
       </header>
@@ -193,18 +247,24 @@ function Home() {
       <main>
         <section className="hero container" id="home">
           <div className="hero-copy">
+            <span className="eyebrow">Premium Uttarakhand travel partner</span>
             <h1>
-              <span>Swastik Trail in Joshimath, Auli &amp; Badrinath.</span>
+              <span>Discover the Beauty of Uttarakhand</span>
             </h1>
             <p>
-              Swastik Trail is your travel partner in Uttarakhand. Book trusted rides for Haridwar, Badrinath, Govindghat, Auli, Joshimath and local or outstation trips.
+              Premium stays, reliable taxis and unforgettable mountain experiences with Swastik Trail.
             </p>
 
             <div className="hero-actions">
-              <Link to="/booking" className="cta-btn primary"><ActionIcon type="taxi" />Book Now</Link>
-              <a className="cta-btn call-now" href="tel:+919456103026"><ActionIcon type="phone" />Call Now</a>
-              <a className="cta-btn whatsapp" href="https://wa.me/919456103026" target="_blank" rel="noreferrer"><ActionIcon type="whatsapp" />WhatsApp</a>
-              <SocialLinks />
+              <a className="cta-btn primary" href="#routes"><ActionIcon type="taxi" />Explore Taxi</a>
+              <a
+                className="cta-btn secondary"
+                href={whatsappUrl('Hello Swastik Trail, I want to explore homestay and hotel booking options.')}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Explore Stays
+              </a>
             </div>
 
             <div className="hero-stats">
@@ -242,6 +302,45 @@ function Home() {
               <li>Safe and reliable service</li>
               <li>Transparent and fair pricing</li>
             </ul>
+          </div>
+        </section>
+
+        <section className="premium-services container" id="services">
+          <div className="section-heading">
+            <span>Our services</span>
+            <h2>Everything you need for a perfect Uttarakhand journey</h2>
+          </div>
+
+          <div className="service-category-grid">
+            {services.map((service) => (
+              <article className="service-category-card" key={service.title}>
+                <div className={`service-category-icon ${service.icon}`} aria-hidden="true">
+                  {service.icon === 'taxi' && 'T'}
+                  {service.icon === 'stay' && 'H'}
+                  {service.icon === 'hotel' && 'H'}
+                  {service.icon === 'tour' && 'P'}
+                </div>
+                <div>
+                  <h3>{service.title}</h3>
+                  <strong>{service.subtitle}</strong>
+                  <p>{service.description}</p>
+                </div>
+                {service.external ? (
+                  <a
+                    className="service-category-action"
+                    href={whatsappUrl(service.message)}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    {service.action}
+                  </a>
+                ) : (
+                  <Link className="service-category-action" to={service.link}>
+                    {service.action}
+                  </Link>
+                )}
+              </article>
+            ))}
           </div>
         </section>
 
@@ -385,14 +484,21 @@ function Home() {
         <section className="contact container" id="contact">
           <div className="contact-box">
             <div>
-              <span>Need a cab now?</span>
-              <h2>Book your ride with Swastik Trail</h2>
+              <span>Plan your Uttarakhand journey</span>
+              <h2>Book your taxi, stay or tour with Swastik Trail</h2>
             </div>
 
             <div className="contact-actions">
-              <Link to="/booking" className="cta-btn secondary"><ActionIcon type="taxi" />Book Now</Link>
+              <Link to="/booking" className="cta-btn secondary"><ActionIcon type="taxi" />Explore Taxi</Link>
               <a className="cta-btn call-now" href="tel:+919456103026"><ActionIcon type="phone" />Call Now</a>
-              <a className="cta-btn whatsapp" href="https://wa.me/919456103026" target="_blank" rel="noreferrer"><ActionIcon type="whatsapp" />WhatsApp</a>
+              <a
+                className="cta-btn whatsapp"
+                href={whatsappUrl('Hello Swastik Trail, I want to book an experience in Uttarakhand.')}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <ActionIcon type="whatsapp" />WhatsApp Booking
+              </a>
             </div>
           </div>
         </section>
@@ -401,8 +507,8 @@ function Home() {
       <footer className="site-footer container">
         <div className="footer-inner">
           <div>
-            <div className="logo-title footer-brand">SWASTIK</div>
-            <p>Safe and comfortable taxi journeys across Uttarakhand.</p>
+            <div className="logo-title footer-brand">Swastik Trail</div>
+            <p>Your Journey, Our Responsibility.</p>
           </div>
 
           <div>
@@ -417,7 +523,7 @@ function Home() {
           <div>
             <h3>Contact</h3>
             <ul>
-              <li>Service area: Joshimath, Uttarakhand</li>
+              <li>Swastik Trail, Joshimath, Uttarakhand</li>
               <li><a href="tel:+919456103026">+91 94561 03026</a></li>
               <li><a href="mailto:chauhanshailesh906@gmail.com">chauhanshailesh906@gmail.com</a></li>
               <li><Link to="/travel-guides/">Travel guides</Link></li>
