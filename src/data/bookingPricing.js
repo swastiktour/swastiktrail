@@ -28,7 +28,7 @@ const dzireRouteFares = {
   'Auli|Dehradun': { oneWay: 9000, roundTrip: 14000 },
   'Auli|Govindghat': { oneWay: 3500, roundTrip: 4500 },
   'Auli|Haridwar': { oneWay: 9000, roundTrip: 14000 },
-  'Auli|Joshimath': { oneWay: 2000, roundTrip: 3000 },
+  'Auli|Joshimath': { oneWay: 1500, roundTrip: 2500 },
   'Auli|Rishikesh': { oneWay: 7500, roundTrip: 12000 },
   'Badrinath|Dehradun': { oneWay: 11000, roundTrip: 15000 },
   'Badrinath|Govindghat': { oneWay: 2000, roundTrip: 3000 },
@@ -42,9 +42,9 @@ const dzireRouteFares = {
   'Govindghat|Haridwar': { oneWay: 9000, roundTrip: 14000 },
   'Govindghat|Joshimath': { oneWay: 2500, roundTrip: 4000 },
   'Govindghat|Rishikesh': { oneWay: 8500, roundTrip: 13000 },
-  'Haridwar|Joshimath': { oneWay: 9000, roundTrip: 14000 },
+  'Haridwar|Joshimath': { oneWay: 8000, roundTrip: 14000 },
   'Haridwar|Rishikesh': { oneWay: 2500, roundTrip: 4000 },
-  'Joshimath|Rishikesh': { oneWay: 7500, roundTrip: 13000 },
+  'Joshimath|Rishikesh': { oneWay: 7000, roundTrip: 12000 },
 };
 
 const ertigaRouteFares = {
@@ -52,7 +52,7 @@ const ertigaRouteFares = {
   'Auli|Dehradun': { oneWay: 10000, roundTrip: 15000 },
   'Auli|Govindghat': { oneWay: 4500, roundTrip: 5500 },
   'Auli|Haridwar': { oneWay: 10000, roundTrip: 15000 },
-  'Auli|Joshimath': { oneWay: 3000, roundTrip: 4000 },
+  'Auli|Joshimath': { oneWay: 1500, roundTrip: 2500 },
   'Auli|Rishikesh': { oneWay: 9000, roundTrip: 14000 },
   'Badrinath|Dehradun': { oneWay: 12000, roundTrip: 16000 },
   'Badrinath|Govindghat': { oneWay: 3000, roundTrip: 4000 },
@@ -66,9 +66,9 @@ const ertigaRouteFares = {
   'Govindghat|Haridwar': { oneWay: 11000, roundTrip: 15000 },
   'Govindghat|Joshimath': { oneWay: 2000, roundTrip: 3000 },
   'Govindghat|Rishikesh': { oneWay: 10000, roundTrip: 15000 },
-  'Haridwar|Joshimath': { oneWay: 10000, roundTrip: 15000 },
+  'Haridwar|Joshimath': { oneWay: 8000, roundTrip: 14000 },
   'Haridwar|Rishikesh': { oneWay: 4500, roundTrip: 6000 },
-  'Joshimath|Rishikesh': { oneWay: 8000, roundTrip: 14000 },
+  'Joshimath|Rishikesh': { oneWay: 7000, roundTrip: 12000 },
 };
 
 const routeFaresByVehicle = {

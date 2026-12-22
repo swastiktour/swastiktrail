@@ -1,31 +1,39 @@
 .booking-container {
   min-height: 100vh;
-  background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+  background:
+    radial-gradient(circle at 88% 10%, rgba(40, 123, 120, 0.08), transparent 20rem),
+    linear-gradient(180deg, #fbfcfb 0%, #f0f5f5 100%);
   padding: 40px 20px;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #183541;
 }
 
 .booking-card {
   position: relative;
-  max-width: 600px;
+  max-width: 700px;
   margin: 0 auto;
   background: white;
-  border-radius: 12px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  border-radius: 28px;
+  border: 1px solid rgba(23, 75, 85, 0.1);
+  box-shadow: 0 24px 60px rgba(24, 53, 65, 0.12);
   padding: 40px;
+  box-sizing: border-box;
 }
 
 .booking-title {
   text-align: center;
   font-size: 32px;
   margin-bottom: 30px;
-  color: #0d1f3d;
+  color: #183541;
   font-weight: 700;
 }
 
 .booking-home-link {
   flex: 0 0 auto;
+  width: fit-content;
   margin-bottom: 18px;
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 /* Progress Indicator */
@@ -36,7 +44,7 @@
 .progress-bar {
   width: 100%;
   height: 6px;
-  background-color: #e0e0e0;
+  background-color: #dce5e7;
   border-radius: 3px;
   overflow: hidden;
   margin-bottom: 20px;
@@ -44,7 +52,7 @@
 
 .progress-fill {
   height: 100%;
-  background: linear-gradient(90deg, #FFB300, #FF8A00);
+  background: linear-gradient(90deg, #287b78, #174b55);
   transition: width 0.3s ease;
 }
 
@@ -58,8 +66,8 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background-color: #f0f0f0;
-  border: 2px solid #ddd;
+  background-color: #f7faf8;
+  border: 2px solid #dce5e7;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -69,13 +77,13 @@
 }
 
 .step-indicator.active {
-  background-color: #FFB300;
-  border-color: #FF8A00;
-  color: #4a2a00;
+  background: linear-gradient(135deg, #287b78, #174b55);
+  border-color: #287b78;
+  color: #fff;
 }
 
 .step-indicator.current {
-  box-shadow: 0 0 0 4px rgba(255, 179, 0, 0.2);
+  box-shadow: 0 0 0 4px rgba(40, 123, 120, 0.16);
 }
 
 .step-label {
@@ -92,7 +100,7 @@
 
 .step-content h2 {
   font-size: 22px;
-  color: #0d1f3d;
+  color: #183541;
   margin-bottom: 20px;
   font-weight: 600;
 }
@@ -105,15 +113,15 @@
   display: block;
   font-size: 14px;
   font-weight: 600;
-  color: #0d1f3d;
+  color: #183541;
   margin-bottom: 8px;
 }
 
 .form-input {
   width: 100%;
   padding: 12px 15px;
-  border: 2px solid #e0e0e0;
-  border-radius: 6px;
+  border: 2px solid #dce5e7;
+  border-radius: 10px;
   font-size: 14px;
   font-family: inherit;
   transition: all 0.3s ease;
@@ -122,12 +130,12 @@
 
 .form-input:focus {
   outline: none;
-  border-color: #FFB300;
-  box-shadow: 0 0 0 3px rgba(255, 179, 0, 0.1);
+  border-color: #287b78;
+  box-shadow: 0 0 0 3px rgba(40, 123, 120, 0.12);
 }
 
 .form-input:hover {
-  border-color: #FFB300;
+  border-color: #287b78;
 }
 
 .form-input textarea {
@@ -144,7 +152,7 @@
   display: block;
   font-size: 14px;
   font-weight: 600;
-  color: #0d1f3d;
+  color: #183541;
   margin-bottom: 10px;
 }
 
@@ -156,9 +164,9 @@
 .toggle-btn {
   flex: 1;
   padding: 12px 15px;
-  border: 2px solid #e0e0e0;
+  border: 2px solid #dce5e7;
   background: white;
-  border-radius: 6px;
+  border-radius: 10px;
   cursor: pointer;
   font-weight: 600;
   color: #666;
@@ -167,14 +175,14 @@
 }
 
 .toggle-btn:hover {
-  border-color: #FFB300;
-  color: #9a5a00;
+  border-color: #287b78;
+  color: #174b55;
 }
 
 .toggle-btn.active {
-  background: linear-gradient(135deg, #FFB300, #FF8A00);
-  color: #4a2a00;
-  border-color: #FF8A00;
+  background: linear-gradient(135deg, #287b78, #174b55);
+  color: #fff;
+  border-color: #287b78;
 }
 
 /* Vehicle Options */
@@ -186,28 +194,28 @@
 
 .vehicle-card {
   padding: 15px;
-  border: 2px solid #e0e0e0;
-  border-radius: 6px;
+  border: 2px solid #dce5e7;
+  border-radius: 10px;
   cursor: pointer;
   transition: all 0.3s ease;
   background: white;
 }
 
 .vehicle-card:hover {
-  border-color: #FFB300;
-  box-shadow: 0 4px 12px rgba(255, 179, 0, 0.2);
+  border-color: #287b78;
+  box-shadow: 0 8px 20px rgba(40, 123, 120, 0.12);
 }
 
 .vehicle-card.selected {
-  background: linear-gradient(135deg, rgba(255, 179, 0, 0.1), rgba(255, 138, 0, 0.1));
-  border-color: #FFB300;
-  box-shadow: 0 4px 12px rgba(255, 179, 0, 0.3);
+  background: linear-gradient(135deg, rgba(40, 123, 120, 0.08), rgba(23, 75, 85, 0.08));
+  border-color: #287b78;
+  box-shadow: 0 8px 20px rgba(40, 123, 120, 0.16);
 }
 
 .vehicle-card h3 {
   margin: 0 0 8px 0;
   font-size: 16px;
-  color: #0d1f3d;
+  color: #183541;
   font-weight: 600;
 }
 
@@ -219,8 +227,9 @@
 
 /* Booking Summary */
 .booking-summary {
-  background: #f8f9fa;
-  border-radius: 6px;
+  background: #f7faf8;
+  border: 1px solid #dce5e7;
+  border-radius: 10px;
   padding: 20px;
   margin-bottom: 20px;
 }
@@ -243,21 +252,21 @@
 }
 
 .summary-item .value {
-  color: #0d1f3d;
+  color: #183541;
   font-weight: 600;
 }
 
 /* Fare Card */
 .fare-card {
-  background: linear-gradient(135deg, #f0f8ff 0%, #fffacd 100%);
-  border: 2px solid #FFB300;
-  border-radius: 8px;
+  background: linear-gradient(135deg, #edf4f2 0%, #fbfaf6 100%);
+  border: 2px solid #287b78;
+  border-radius: 12px;
   padding: 20px;
   margin-bottom: 20px;
 }
 
 .fare-card h3 {
-  color: #0d1f3d;
+  color: #183541;
   margin-top: 0;
   margin-bottom: 15px;
   font-size: 18px;
@@ -283,11 +292,11 @@
 
 .fare-item span:last-child {
   font-weight: 600;
-  color: #0d1f3d;
+  color: #183541;
 }
 
 .fare-item.total {
-  border-top: 2px solid #FFB300;
+  border-top: 2px solid #287b78;
   padding-top: 15px;
   margin-top: 10px;
   font-size: 16px;
@@ -295,7 +304,7 @@
 
 .fare-amount {
   font-size: 24px !important;
-  color: #9a5a00 !important;
+  color: #174b55 !important;
 }
 
 .fare-card-heading {
@@ -344,12 +353,12 @@
 }
 
 .fare-comparison strong {
-  color: #0d1f3d;
+  color: #183541;
   font-size: 20px;
 }
 
 .fare-comparison .user-offer-value {
-  color: #9a5a00;
+  color: #174b55;
 }
 
 .fare-offer {
@@ -361,7 +370,7 @@
 .fare-offer label {
   display: block;
   margin-bottom: 8px;
-  color: #0d1f3d;
+  color: #183541;
   font-weight: 600;
   font-size: 14px;
 }
@@ -377,7 +386,7 @@
 
 .fare-offer-input > span {
   padding: 0 12px;
-  color: #0d1f3d;
+  color: #183541;
   font-weight: 700;
 }
 
@@ -429,7 +438,7 @@
 
 .payment-confirmation h3 {
   margin-top: 0;
-  color: #0d1f3d;
+  color: #183541;
 }
 
 .payment-amount {
@@ -438,7 +447,7 @@
 }
 
 .payment-amount strong {
-  color: #9a5a00;
+  color: #174b55;
   font-size: 20px;
 }
 
@@ -460,7 +469,7 @@
 
 .upi-payment > p:first-child {
   margin-top: 0;
-  color: #0d1f3d;
+  color: #183541;
   font-weight: 600;
 }
 
@@ -475,7 +484,7 @@
 
 .upi-id {
   margin-bottom: 0;
-  color: #0d1f3d;
+  color: #183541;
 }
 
 .mobile-pay-button {
@@ -497,7 +506,7 @@
   cursor: pointer;
   width: 18px;
   height: 18px;
-  accent-color: #FFB300;
+  accent-color: #287b78;
 }
 
 .terms-check label {
@@ -518,7 +527,7 @@
   flex: 1;
   padding: 14px 20px;
   border: none;
-  border-radius: 6px;
+  border-radius: 12px;
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
@@ -536,25 +545,25 @@
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #FFB300, #FF8A00);
-  color: #4a2a00;
+  background: linear-gradient(135deg, #287b78, #174b55);
+  color: #fff;
   border: none;
 }
 
 .btn-primary:hover:not(:disabled) {
   transform: translateY(-2px);
-  box-shadow: 0 6px 12px rgba(255, 179, 0, 0.4);
+  box-shadow: 0 10px 24px rgba(29, 98, 95, 0.24);
 }
 
 .btn-secondary {
-  background: #f0f0f0;
-  color: #0d1f3d;
-  border: 2px solid #e0e0e0;
+  background: #fff;
+  color: #174b55;
+  border: 2px solid #cad8d1;
 }
 
 .btn-secondary:hover:not(:disabled) {
-  background: #e0e0e0;
-  border-color: #999;
+  background: #f7fbf8;
+  border-color: #287b78;
 }
 
 .btn-success {
@@ -613,16 +622,18 @@
   }
 
   .booking-card {
+    width: 100%;
+    box-sizing: border-box;
     padding: 20px 15px;
   }
 
   .step-indicators {
-    gap: 8px;
+    gap: 4px;
   }
 
   .step-indicator {
-    width: 35px;
-    height: 35px;
+    width: 32px;
+    height: 32px;
     font-size: 12px;
   }
 
